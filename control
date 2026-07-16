@@ -1,0 +1,10 @@
+Package: com.example.basetemplatetweak
+Name: BaseTemplateTweak
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Generic MobileSubstrate tweak template for iOS Theos projects
+Maintainer: Your Name
+Author: Your Name
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Tag: role::tweaks, compatible_min::ios16.0 

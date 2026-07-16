@@ -1,0 +1,11 @@
+# Theos specific
+*.dylib
+*.bundle
+*.deb
+*.dSYM.zip
+*.dSYM
+packages/
+theos/
+obj/
+.DS_Store 
+.theos
